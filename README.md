@@ -133,19 +133,29 @@
 </td>
 <td width="50%" align="center">
 
-<h3>💻 Most Used Languages</h3>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BekkamMallishwari&layout=compact&langs_count=6&theme=radical&hide_border=true&title_color=ff4da6&text_color=a9f6f0&bg_color=151321" width="100%" alt="Most Used Languages"/>
+<!-- Most Used Languages -->
+<h3 align="center">💻 Most Used Languages</h3>
 
-<h3>📈 Contribution Activity</h3>
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=BekkamMallishwari&layout=compact&langs_count=6&theme=radical&hide_border=true&title_color=ff4da6&text_color=a9f6f0&bg_color=151321"
+    width="100%"
+    alt="Most Used Languages"
+  />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BekkamMallishwari&bg_color=151321&color=a9f6f0&line=ff4da6&point=ffcc00&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+<!-- Contribution Activity -->
+<h3 align="center">📈 Contribution Activity</h3>
 
-</td>
-</tr>
-</table>
-
-
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=BekkamMallishwari&bg_color=151321&color=a9f6f0&line=ff4da6&point=ffcc00&area=true&hide_border=true&height=260"
+    width="100%"
+    height="260"
+    alt="Contribution Activity Graph"
+  />
+</p>
 
 
 ---
