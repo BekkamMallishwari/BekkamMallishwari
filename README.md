@@ -116,43 +116,38 @@
 
 ---
 
-# 📡 04 / GITHUB TELEMETRY
+<h2 align="center">📊 GitHub Statistics</h2>
 
-*A snapshot of the work happening behind the scenes.*
-
-<table width="100%" align="center">
+<table>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="50%" align="center">
 
-<h3>📊 GitHub Statistics</h3>
+<h3>📊 GitHub Stats</h3>
 
-<img src="https://github-readme-stats.vercel.app/api?username=BekkamMallishwari&show_icons=true&theme=radical&hide_border=true&cache_seconds=86400" width="100%" />
-
-<br/>
+<img src="https://github-readme-stats.vercel.app/api?username=BekkamMallishwari&show_icons=true&theme=radical&hide_border=true&title_color=ff4da6&icon_color=ffcc00&text_color=a9f6f0&bg_color=151321" width="100%" alt="GitHub Stats"/>
 
 <h3>🔥 Contribution Streak</h3>
 
-<img src="https://streak-stats.demolab.com?user=BekkamMallishwari&theme=radical&hide_border=true" width="100%" />
+<img src="https://streak-stats.demolab.com?user=BekkamMallishwari&theme=radical&hide_border=true&background=151321&ring=ff4da6&fire=ff4da6&currStreakLabel=ffcc00" width="100%" alt="Contribution Streak"/>
 
 </td>
-
-<td width="50%" valign="top" align="center">
+<td width="50%" align="center">
 
 <h3>💻 Most Used Languages</h3>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BekkamMallishwari&layout=compact&theme=radical&hide_border=true&cache_seconds=86400" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BekkamMallishwari&layout=compact&langs_count=6&theme=radical&hide_border=true&title_color=ff4da6&text_color=a9f6f0&bg_color=151321" width="100%" alt="Most Used Languages"/>
 
-<br/>
+<h3>📈 Contribution Activity</h3>
 
-<h3 align="center">📈 Contribution Activity</h3>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BekkamMallishwari&bg_color=151321&color=a9f6f0&line=ff4da6&point=ffcc00&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=BekkamMallishwari&theme=react-dark&hide_border=true"
-    width="100%"
-    alt="Contribution Activity Graph"
-  />
-</p>
+</td>
+</tr>
+</table>
+
+
+
+
 ---
 
 
