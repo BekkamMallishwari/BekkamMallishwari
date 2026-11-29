@@ -118,44 +118,51 @@
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 <h3>📊 GitHub Stats</h3>
 
-<img src="https://github-readme-stats.vercel.app/api?username=BekkamMallishwari&show_icons=true&theme=radical&hide_border=true&title_color=ff4da6&icon_color=ffcc00&text_color=a9f6f0&bg_color=151321" width="100%" alt="GitHub Stats"/>
+<img
+  src="https://github-readme-stats.vercel.app/api?username=BekkamMallishwari&show_icons=true&theme=radical&hide_border=true&title_color=ff4da6&icon_color=ffcc00&text_color=a9f6f0&bg_color=151321"
+  width="100%"
+  alt="GitHub Stats"
+/>
 
 <h3>🔥 Contribution Streak</h3>
 
-<img src="https://streak-stats.demolab.com?user=BekkamMallishwari&theme=radical&hide_border=true&background=151321&ring=ff4da6&fire=ff4da6&currStreakLabel=ffcc00" width="100%" alt="Contribution Streak"/>
+<img
+  src="https://streak-stats.demolab.com?user=BekkamMallishwari&theme=radical&hide_border=true&background=151321&ring=ff4da6&fire=ff4da6&currStreakLabel=ffcc00"
+  width="100%"
+  alt="Contribution Streak"
+/>
 
 </td>
-<td width="50%" align="center">
 
+<td width="50%" align="center" valign="top">
 
-<!-- Most Used Languages -->
-<h3 align="center">💻 Most Used Languages</h3>
+<h3>💻 Most Used Languages</h3>
 
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=BekkamMallishwari&layout=compact&langs_count=6&theme=radical&hide_border=true&title_color=ff4da6&text_color=a9f6f0&bg_color=151321"
-    width="100%"
-    alt="Most Used Languages"
-  />
-</p>
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=BekkamMallishwari&layout=compact&langs_count=6&theme=radical&hide_border=true&title_color=ff4da6&text_color=a9f6f0&bg_color=151321"
+  width="100%"
+  alt="Most Used Languages"
+/>
 
-<!-- Contribution Activity -->
-<h3 align="center">📈 Contribution Activity</h3>
+<h3>📈 Contribution Activity</h3>
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=BekkamMallishwari&bg_color=151321&color=a9f6f0&line=ff4da6&point=ffcc00&area=true&hide_border=true&height=260"
-    width="100%"
-    height="260"
-    alt="Contribution Activity Graph"
-  />
-</p>
+<img
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=BekkamMallishwari&bg_color=151321&color=a9f6f0&line=ff4da6&point=ffcc00&area=true&hide_border=true&height=260"
+  width="100%"
+  alt="Contribution Activity Graph"
+/>
+
+</td>
+</tr>
+</table>
+
+---
 
 
 ---
