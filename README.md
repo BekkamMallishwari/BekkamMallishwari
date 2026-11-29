@@ -144,14 +144,15 @@
 
 <br/>
 
-<h3>📈 Contribution Activity</h3>
+<h3 align="center">📈 Contribution Activity</h3>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BekkamMallishwari&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</td>
-</tr>
-</table>
-
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=BekkamMallishwari&theme=react-dark&hide_border=true"
+    width="100%"
+    alt="Contribution Activity Graph"
+  />
+</p>
 ---
 
 
