@@ -237,16 +237,6 @@ Successfully contributed a user-facing feature that was merged, reviewed, and sh
   <a href="https://gssoc.girlscript.org/profile/0032949c-a819-43ce-b7ee-4112688236ad"><img src="https://gssoc.girlscript.org/badges/milestone/bounty_hunter.png" width="140" alt="Bounty Hunter"></a>
 </p>
 
-### 🚀 Open Source Impact
-
-- 🔀 **6 Pull Requests merged**
-- 📦 Contributed to **3 open-source repositories**
-- 🐛 Fixed bugs and implemented new features
-- 💻 Worked on beginner, intermediate, and advanced contributions
-- 💰 Completed multiple GSSoC bounty tasks
-- 🤝 Collaborated with open-source maintainers
-- 🌱 Strengthened real-world Git and GitHub development experience
-
 ### 🔗 GSSoC Profile
 
 <p align="center">
