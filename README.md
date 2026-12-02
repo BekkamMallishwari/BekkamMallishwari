@@ -37,8 +37,6 @@
 
 ---
 
----
-
 # 🛠️ Syntactic Core (Tech Stack)
 
 <table align="center">
