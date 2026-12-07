@@ -177,6 +177,7 @@
 - **Explore Generative AI** – Completed August 29, 2026 | [View Badge](https://learn.microsoft.com/api/achievements/share/en-in/MallishwariBekkam-0925/K9RXCXRB?sharingId=CE9BE8B21A6183C0)
 
 **Progress:** 2 Microsoft Learn badges earned! 🏆
+
 ___
 
 # 🏆 Open Source Achievements
