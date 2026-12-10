@@ -296,7 +296,7 @@ Email Me
 </td>
 
 <td align="center" width="25%">
-<a href="https://bekkammallishwari.github.io/portfolio-final/">
+<a href="https://portfolio-final-iota-sand.vercel.app/">
 <img src="https://img.icons8.com/color/96/domain.png" width="55"><br><br>
 <b>Portfolio</b><br>
 Visit Website
