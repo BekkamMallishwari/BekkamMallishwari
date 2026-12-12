@@ -307,27 +307,62 @@ Visit Website
 
 ___
 
-
-<h2 align="center">💡 Developer Philosophy</h2>
+<!-- DEVELOPER PHILOSOPHY -->
 
 <div align="center">
 
-<br/>
-
-<blockquote>
-<h3>
-"Every commit is a step toward mastery.<br/>
-Every project is an opportunity to create<br/>
-meaningful impact."
-</h3>
-</blockquote>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:064E3B,50:0F172A,100:1E3A8A&text=DEVELOPER%20PHILOSOPHY&fontSize=30&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/✨_ALWAYS_LEARNING-10B981?style=for-the-badge" />
-<img src="https://img.shields.io/badge/💻_ALWAYS_BUILDING-3B82F6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🚀_ALWAYS_IMPROVING-F5B82E?style=for-the-badge" />
+### ❝
+### Every commit is a step toward mastery.
+### Every project is an opportunity to create
+### meaningful impact.
+### ❞
 
+<br/>
+
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/01-10B981?style=for-the-badge&labelColor=0D1117" />
 <br/><br/>
+🌱
+<br/>
+<b>LEARN</b>
+<br/>
+<sub>Stay curious. Keep exploring.</sub>
+</td>
+
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/02-3B82F6?style=for-the-badge&labelColor=0D1117" />
+<br/><br/>
+⚡
+<br/>
+<b>BUILD</b>
+<br/>
+<sub>Turn ideas into reality.</sub>
+</td>
+
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/03-F5B82E?style=for-the-badge&labelColor=0D1117" />
+<br/><br/>
+🚀
+<br/>
+<b>IMPROVE</b>
+<br/>
+<sub>Make every iteration better.</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<code>THINK</code> &nbsp; → &nbsp; <code>CREATE</code> &nbsp; → &nbsp; <code>INNOVATE</code>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:10B981,50:3B82F6,100:F5B82E" width="75%" />
 
 </div>
