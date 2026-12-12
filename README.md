@@ -313,8 +313,6 @@ ___
 
 <h2>💡 DEVELOPER PHILOSOPHY</h2>
 
-<br/>
-
 <code>LEARN</code> &nbsp; • &nbsp;
 <code>BUILD</code> &nbsp; • &nbsp;
 <code>IMPROVE</code> &nbsp; • &nbsp;
@@ -327,16 +325,12 @@ Every commit is a step toward mastery.<br/>
 Every project is an opportunity to create meaningful impact.
 </h3>
 
-<br/>
-
 <p>
-  <b>Always Learning</b> &nbsp; · &nbsp;
-  <b>Always Building</b> &nbsp; · &nbsp;
-  <b>Always Improving</b>
+<b>Always Learning</b> &nbsp; <font color="#10B981">|</font> &nbsp;
+<b>Always Building</b> &nbsp; <font color="#10B981">|</font> &nbsp;
+<b>Always Improving</b>
 </p>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:2563EB,100:8B5CF6&height=100&section=footer&reversal=false" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=65&section=footer" width="100%"/>
 
 </div>
