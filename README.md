@@ -307,62 +307,36 @@ Visit Website
 
 ___
 
-
 <!-- DEVELOPER PHILOSOPHY -->
 
 <div align="center">
 
-<h2>⌘ Developer Philosophy</h2>
+<h2>💡 DEVELOPER PHILOSOPHY</h2>
+
+<br/>
+
+<code>LEARN</code> &nbsp; • &nbsp;
+<code>BUILD</code> &nbsp; • &nbsp;
+<code>IMPROVE</code> &nbsp; • &nbsp;
+<code>REPEAT</code>
+
+<br/><br/>
+
+<h3>
+Every commit is a step toward mastery.<br/>
+Every project is an opportunity to create meaningful impact.
+</h3>
 
 <br/>
 
 <p>
-  <i>"Every commit is a step toward mastery.<br/>
-  Every project is an opportunity to create meaningful impact."</i>
+  <b>Always Learning</b> &nbsp; · &nbsp;
+  <b>Always Building</b> &nbsp; · &nbsp;
+  <b>Always Improving</b>
 </p>
 
 <br/>
 
-<table>
-<tr>
-<td align="center" width="33%">
-  <sub><b>01 / LEARN</b></sub>
-  <br/><br/>
-  <code>01</code>
-  <br/><br/>
-  <sub>Stay curious.<br/>Keep exploring.</sub>
-</td>
-
-<td align="center" width="33%">
-  <sub><b>02 / BUILD</b></sub>
-  <br/><br/>
-  <code>&lt;/&gt;</code>
-  <br/><br/>
-  <sub>Turn ideas<br/>into reality.</sub>
-</td>
-
-<td align="center" width="33%">
-  <sub><b>03 / IMPROVE</b></sub>
-  <br/><br/>
-  <code>↗</code>
-  <br/><br/>
-  <sub>Make every<br/>iteration better.</sub>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<sub>
-  <b>THINK</b> &nbsp; → &nbsp;
-  <b>CREATE</b> &nbsp; → &nbsp;
-  <b>INNOVATE</b>
-</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/LEARNING-10B981?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/BUILDING-3B82F6?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/IMPROVING-F5B82E?style=flat-square&labelColor=0D1117"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:2563EB,100:8B5CF6&height=100&section=footer&reversal=false" width="100%"/>
 
 </div>
