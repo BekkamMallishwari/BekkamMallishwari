@@ -306,11 +306,32 @@ Visit Website
 </table>
 ___
 
+<h2 align="center">💡 Developer Philosophy</h2>
 
-# 💡 Developer Philosophy
+<div align="center">
 
-> "Every commit is a step toward mastery. Every project is an opportunity to create meaningful impact."
+<table>
+<tr>
+<td align="center">
 
-<p align="center">
-⭐ Always Learning • Always Building • Always Improving ⭐
-</p>
+<br/>
+
+<h3>
+"Every commit is a step toward mastery.<br/>
+Every project is an opportunity to create<br/>
+meaningful impact."
+</h3>
+
+<br/>
+
+<img src="https://img.shields.io/badge/✨_Always_Learning-16A085?style=for-the-badge" />
+<img src="https://img.shields.io/badge/💻_Always_Building-2980B9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🚀_Always_Improving-D4A017?style=for-the-badge" />
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+</div>
