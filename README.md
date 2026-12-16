@@ -223,7 +223,7 @@ Successfully contributed a user-facing feature that was merged, reviewed, and sh
 
 ### 🏅 GSSoC 2026 Badges
 
-<
+
 
 <p align="center">
   <a href="https://gssoc.girlscript.org/profile/0032949c-a819-43ce-b7ee-4112688236ad"><img src="https://gssoc.girlscript.org/badges/milestone/role_contributor.png" width="140" alt="Contributor"></a>
