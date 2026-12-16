@@ -306,6 +306,7 @@ Visit Website
 </table>
 
 ___
+
 <!-- DEVELOPER PHILOSOPHY -->
 
 <div align="center">
