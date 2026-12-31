@@ -42,7 +42,7 @@
     font-size="12"
     font-family="Arial, Helvetica, sans-serif"
 >
-    December 2026 • 84 contributions
+    January 2027 • 0 contributions
 </text>
 
 
@@ -97,7 +97,7 @@
         font-size="11"
         font-family="Arial, Helvetica, sans-serif"
     >
-        4
+        1
     </text>
     
     <line
@@ -117,7 +117,7 @@
         font-size="11"
         font-family="Arial, Helvetica, sans-serif"
     >
-        8
+        2
     </text>
     
     <line
@@ -137,7 +137,7 @@
         font-size="11"
         font-family="Arial, Helvetica, sans-serif"
     >
-        12
+        3
     </text>
     
     <line
@@ -157,7 +157,7 @@
         font-size="11"
         font-family="Arial, Helvetica, sans-serif"
     >
-        16
+        4
     </text>
     
     <line
@@ -177,7 +177,7 @@
         font-size="11"
         font-family="Arial, Helvetica, sans-serif"
     >
-        20
+        5
     </text>
     
     <line
@@ -800,62 +800,8 @@
         31
     </text>
     
-    <polygon
-        points="80.00,365 80.00,321.50 112.67,350.50 145.33,350.50 178.00,365.00 210.67,350.50 243.33,307.00 276.00,336.00 308.67,350.50 341.33,350.50 374.00,321.50 406.67,336.00 439.33,278.00 472.00,278.00 504.67,365.00 537.33,321.50 570.00,336.00 602.67,365.00 635.33,249.00 668.00,307.00 700.67,350.50 733.33,365.00 766.00,263.50 798.67,292.50 831.33,191.00 864.00,307.00 896.67,365.00 929.33,350.50 962.00,307.00 994.67,350.50 1027.33,350.50 1060.00,365.00 1060.00,365"
-        fill="#238636"
-        fill-opacity="0.25"
-    />
-    
-    <polyline
-        points="80.00,321.50 112.67,350.50 145.33,350.50 178.00,365.00 210.67,350.50 243.33,307.00 276.00,336.00 308.67,350.50 341.33,350.50 374.00,321.50 406.67,336.00 439.33,278.00 472.00,278.00 504.67,365.00 537.33,321.50 570.00,336.00 602.67,365.00 635.33,249.00 668.00,307.00 700.67,350.50 733.33,365.00 766.00,263.50 798.67,292.50 831.33,191.00 864.00,307.00 896.67,365.00 929.33,350.50 962.00,307.00 994.67,350.50 1027.33,350.50 1060.00,365.00"
-        fill="none"
-        stroke="#39d353"
-        stroke-width="3"
-        stroke-linejoin="round"
-        stroke-linecap="round"
-    />
-    
     <circle
         cx="80.00"
-        cy="321.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 01: 3 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="112.67"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 02: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="145.33"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 03: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="178.00"
         cy="365.00"
         r="4"
         fill="#39d353"
@@ -863,358 +809,7 @@
         stroke-width="2"
     >
         <title>
-            Dec 04: 0 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="210.67"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 05: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="243.33"
-        cy="307.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 06: 4 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="276.00"
-        cy="336.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 07: 2 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="308.67"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 08: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="341.33"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 09: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="374.00"
-        cy="321.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 10: 3 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="406.67"
-        cy="336.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 11: 2 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="439.33"
-        cy="278.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 12: 6 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="472.00"
-        cy="278.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 13: 6 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="504.67"
-        cy="365.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 14: 0 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="537.33"
-        cy="321.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 15: 3 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="570.00"
-        cy="336.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 16: 2 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="602.67"
-        cy="365.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 17: 0 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="635.33"
-        cy="249.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 18: 8 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="668.00"
-        cy="307.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 19: 4 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="700.67"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 20: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="733.33"
-        cy="365.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 21: 0 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="766.00"
-        cy="263.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 22: 7 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="798.67"
-        cy="292.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 23: 5 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="831.33"
-        cy="191.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 24: 12 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="864.00"
-        cy="307.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 25: 4 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="896.67"
-        cy="365.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 26: 0 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="929.33"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 27: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="962.00"
-        cy="307.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 28: 4 contributions
-        </title>
-    </circle>
-    
-    <circle
-        cx="994.67"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 29: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="1027.33"
-        cy="350.50"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 30: 1 contribution
-        </title>
-    </circle>
-    
-    <circle
-        cx="1060.00"
-        cy="365.00"
-        r="4"
-        fill="#39d353"
-        stroke="#0d1117"
-        stroke-width="2"
-    >
-        <title>
-            Dec 31: 0 contributions
+            Jan 01: 0 contributions
         </title>
     </circle>
     
