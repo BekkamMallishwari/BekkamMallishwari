@@ -42,7 +42,7 @@
     font-size="12"
     font-family="Arial, Helvetica, sans-serif"
 >
-    January 2027 • 0 contributions
+    January 2027 • 2 contributions
 </text>
 
 
@@ -800,8 +800,36 @@
         31
     </text>
     
+    <polygon
+        points="80.00,365 80.00,249.00 112.67,365.00 112.67,365"
+        fill="#238636"
+        fill-opacity="0.25"
+    />
+    
+    <polyline
+        points="80.00,249.00 112.67,365.00"
+        fill="none"
+        stroke="#39d353"
+        stroke-width="3"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+    />
+    
     <circle
         cx="80.00"
+        cy="249.00"
+        r="4"
+        fill="#39d353"
+        stroke="#0d1117"
+        stroke-width="2"
+    >
+        <title>
+            Jan 01: 2 contributions
+        </title>
+    </circle>
+    
+    <circle
+        cx="112.67"
         cy="365.00"
         r="4"
         fill="#39d353"
@@ -809,7 +837,7 @@
         stroke-width="2"
     >
         <title>
-            Jan 01: 0 contributions
+            Jan 02: 0 contributions
         </title>
     </circle>
     
